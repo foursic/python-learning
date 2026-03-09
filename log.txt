@@ -1,0 +1,4 @@
+2026-03-01 10:00:00 INFO Application started
+2026-03-01 10:01:00 ERROR Database connection failed
+2026-03-01 10:02:00 WARNING Disk space low
+2026-03-01 10:03:00 ERROR Database connection failed
